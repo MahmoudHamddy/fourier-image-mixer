@@ -1,0 +1,160 @@
+img {
+    width: 500px;
+    height: 300px;
+}
+
+* {
+    user-select: none;
+}
+
+.container {
+    display: grid;
+    grid-column-gap: 50px;
+    grid-row-gap: 50px;
+    grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+    grid-template-rows: repeat(3, minmax(300px, 600px));
+    width: 90%;
+    margin: 0 auto;
+    max-height: 700px;
+    height: 800px;
+    grid-gap: space;
+    padding-top: 20px;
+    padding: 50px;
+
+}
+
+.out {
+    margin: 0 5px;
+    grid-column: 2/4;
+    grid-row: 2/3;
+    margin-left: -250px;
+
+}
+
+.first_in {
+    grid-column: 1/2;
+    grid-row: 1/2;
+    width: 500px;
+    height: 400px;
+    margin-left: -20px;
+}
+
+.second_in {
+    grid-column: 2/3;
+    grid-row: 1/2;
+    width: 500px;
+    height: 400px;
+    margin-left: 40px;
+
+}
+
+.cropper-wrap-box {
+    width: 500px !important;
+    height: 300px !important;
+
+}
+
+.cropper-drag-box.cropper-crop.cropper-modal {
+    width: 500px !important;
+    height: 300px !important;
+}
+
+#img_cont,
+#img_cont2 {
+    display: inline;
+}
+
+input {
+    margin-top: 20px;
+}
+
+.first_uploader {
+    position: absolute;
+    left: 580px;
+    top: 50px;
+}
+
+.selector_first {
+    position: absolute;
+    left: 580px;
+    top: 100px;
+    display: flex;
+    flex-direction: column;
+}
+
+.second_uploader {
+    position: absolute;
+    left: 1310px;
+    top: 50px;
+}
+
+.selector_second {
+    position: absolute;
+    left: 1310px;
+    top: 100px;
+    display: flex;
+    flex-direction: column;
+}
+
+button {
+    font-family: sans-serif;
+    outline: none;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    padding: 8px;
+    background-color: #080a49f1;
+    cursor: pointer;
+    margin-top: 15px;
+    margin-bottom: 10px;
+    font-size: 1rem;
+    width: 150px;
+}
+
+.back_ground {
+    width: 1500px;
+    height: 800px;
+    z-index: -100;
+    background-color: #d3d3d3;
+    position: absolute;
+    border-radius: 1.5rem;
+}
+
+.small_back1 {
+    width: 700px;
+    height: 350px;
+    z-index: -99;
+    background-color: #9b9b9b76;
+    position: absolute;
+    border-radius: 1.5rem;
+    left: 50px;
+    top: 30px;
+}
+
+.small_back2 {
+    width: 700px;
+    height: 350px;
+    z-index: -99;
+    background-color: #9b9b9b76;
+    position: absolute;
+    border-radius: 1.5rem;
+    left: 780px;
+    top: 30px;
+}
+
+.small_back3 {
+    width: 680px;
+    height: 340px;
+    z-index: -99;
+    background-color: #9b9b9b76;
+    position: absolute;
+    border-radius: 1.5rem;
+    left: 485px;
+    top: 390px;
+}
+
+.out_side {
+    position: absolute;
+    left: 1010px;
+    top: 530px;
+}
